@@ -1,0 +1,45 @@
+======================================
+TASK 1: BINARY SEARCH TREE OPERATIONS
+======================================
+
+Inserting Elements:
+[46, 23, 74, 20, 96, 60, 89]
+
+Inorder Traversal After Insertion:
+[20, 23, 46, 60, 74, 89, 96]
+
+Search Operations:
+Search 20: True
+Search 90: False
+
+Delete Leaf Node (20):
+Inorder Traversal:
+[23, 46, 60, 74, 89, 96]
+
+Insert 65 to Create One Child Case
+Inorder Traversal:
+[23, 46, 60, 65, 74, 89, 96]
+
+Delete Node with One Child (60):
+Inorder Traversal:
+[23, 46, 65, 74, 89, 96]
+
+Delete Node with Two Children (74):
+Inorder Traversal:
+[23, 46, 65, 89, 96]
+
+======================================
+TASK 2: GRAPH BFS & DFS
+======================================
+
+Adjacency List:
+
+A -> [('B', 2), ('C', 4)]
+B -> [('D', 7), ('E', 3)]
+C -> [('E', 1), ('F', 8)]
+D -> [('F', 5)]
+E -> [('D', 2), ('F', 6)]
+
+BFS Traversal: A B C D E F 
+
+DFS Traversal: A B D F E C 
